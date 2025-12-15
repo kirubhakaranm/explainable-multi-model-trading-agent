@@ -1,0 +1,71 @@
+# Backup CSV files
+data/processed/absa_dataset - Copy.csv
+data/processed/absa_dataset - Manual.csv
+data/processed/absa_dataset - Prev.csv
+
+# FinBERT models (too large)
+data/models/finbert_absa
+data/models/finbert_absa.zip
+
+# Unwanted PDFs and extra CSVs
+data/raw/news/CSCI635_Final_Project_Report_and_Presentation.pdf
+data/raw/news/selected_1000_labeled_automated.csv
+data/raw/news/synthetic_1000_labeled.csv
+
+# Utility scripts
+file_size_checker.py
+
+# QR code folder
+qrcode/
+
+# Archive data (FinancialPhraseBank)
+data/raw/news/archive/
+
+# Old non-stratified splits
+data/processed/splits/
+
+# Embeddings cache
+data/embeddings_cache/
+
+# All raw data
+data/raw/
+
+# All pickle files
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+logs/
+
+# Results
+results/
+data/results/
+
+# Checkpoints
+checkpoints/
+data/checkpoints/
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+src/preprocessing

@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+docs/
+*.txt
+!requirements.txt
+
+# Data - UPDATED: Keep training data for Docker build
+data/raw/news/*.csv
+data/raw/prices/*
+# KEEP: data/processed/absa_dataset.csv (needed for training)
+# KEEP: data/processed/splits_stratified/ (needed for training)
+data/results/*
+data/logs/*
+
+# Embeddings will be downloaded during build
+data/embeddings_cache/*.pkl
+
+# Notebooks
+notebooks/
+*.ipynb
+
+# Tests
+tests/
+*_test.py
+test_*.py
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Checkpoints
+checkpoints/
+*.ckpt
+
+# Temporary
+tmp/
+temp/
+*.tmp

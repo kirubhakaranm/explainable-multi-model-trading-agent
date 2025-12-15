@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: emmta-dashboard
+    env: docker
+    plan: starter  # $7/month - 30 min build limit, 512MB RAM
+    region: oregon
+    branch: deployment_branch
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    
+    # Environment variables
+    envVars:
+      - key: PORT
+        value: 8501
+      - key: PYTHONUNBUFFERED
+        value: 1
+      - key: STREAMLIT_SERVER_PORT
+        value: 8501
+      - key: STREAMLIT_SERVER_ADDRESS
+        value: 0.0.0.0
+      - key: STREAMLIT_SERVER_HEADLESS
+        value: true
+    
+    # Health check
+    healthCheckPath: /_stcore/health
+    
+    # Auto-deploy on push
+    autoDeploy: true

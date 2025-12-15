@@ -1,0 +1,27 @@
+{
+  "absa": {
+    "Earnings": 0.20,
+    "Revenue": 0.15,
+    "Market_Position": 0.10,
+    "Regulatory_Risk": 0.10,
+    "Management": 0.08,
+    "Acquisitions": 0.08,
+    "Product_Innovation": 0.10,
+    "Operational_Issues": 0.10,
+    "Market_Sentiment": 0.05,
+    "Future_Guidance": 0.04
+  },
+  "technical": {
+    "rsi_weight": 0.3,
+    "macd_weight": 0.7
+  },
+  "contribution": {
+    "absa_contribution": 0.6,
+    "technical_contribution": 0.4
+  },
+  "thresholds": {
+    "buy_threshold": 0.3,
+    "sell_threshold": -0.3,
+    "min_confidence": 0.15
+  }
+}

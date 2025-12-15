@@ -1,0 +1,172 @@
+{
+  "Earnings": {
+    "train": {
+      "positive": 29,
+      "negative": 32,
+      "neutral": 289
+    },
+    "val": {
+      "positive": 2,
+      "negative": 6,
+      "neutral": 67
+    },
+    "test": {
+      "positive": 4,
+      "negative": 8,
+      "neutral": 63
+    }
+  },
+  "Revenue": {
+    "train": {
+      "positive": 78,
+      "negative": 38,
+      "neutral": 234
+    },
+    "val": {
+      "positive": 16,
+      "negative": 10,
+      "neutral": 49
+    },
+    "test": {
+      "positive": 14,
+      "negative": 12,
+      "neutral": 49
+    }
+  },
+  "Market_Position": {
+    "train": {
+      "positive": 84,
+      "negative": 28,
+      "neutral": 238
+    },
+    "val": {
+      "positive": 28,
+      "negative": 4,
+      "neutral": 43
+    },
+    "test": {
+      "positive": 17,
+      "negative": 4,
+      "neutral": 54
+    }
+  },
+  "Regulatory_Risk": {
+    "train": {
+      "positive": 12,
+      "negative": 29,
+      "neutral": 309
+    },
+    "val": {
+      "positive": 7,
+      "negative": 8,
+      "neutral": 60
+    },
+    "test": {
+      "positive": 4,
+      "negative": 5,
+      "neutral": 66
+    }
+  },
+  "Management": {
+    "train": {
+      "positive": 13,
+      "negative": 19,
+      "neutral": 318
+    },
+    "val": {
+      "positive": 4,
+      "negative": 5,
+      "neutral": 66
+    },
+    "test": {
+      "positive": 6,
+      "negative": 1,
+      "neutral": 68
+    }
+  },
+  "Acquisitions": {
+    "train": {
+      "positive": 14,
+      "negative": 3,
+      "neutral": 333
+    },
+    "val": {
+      "positive": 3,
+      "negative": 0,
+      "neutral": 72
+    },
+    "test": {
+      "positive": 5,
+      "negative": 1,
+      "neutral": 69
+    }
+  },
+  "Product_Innovation": {
+    "train": {
+      "positive": 67,
+      "negative": 9,
+      "neutral": 274
+    },
+    "val": {
+      "positive": 18,
+      "negative": 0,
+      "neutral": 57
+    },
+    "test": {
+      "positive": 12,
+      "negative": 1,
+      "neutral": 62
+    }
+  },
+  "Operational_Issues": {
+    "train": {
+      "positive": 9,
+      "negative": 47,
+      "neutral": 294
+    },
+    "val": {
+      "positive": 1,
+      "negative": 11,
+      "neutral": 63
+    },
+    "test": {
+      "positive": 1,
+      "negative": 11,
+      "neutral": 63
+    }
+  },
+  "Market_Sentiment": {
+    "train": {
+      "positive": 87,
+      "negative": 51,
+      "neutral": 212
+    },
+    "val": {
+      "positive": 24,
+      "negative": 6,
+      "neutral": 45
+    },
+    "test": {
+      "positive": 14,
+      "negative": 5,
+      "neutral": 56
+    }
+  },
+  "Future_Guidance": {
+    "train": {
+      "positive": 34,
+      "negative": 74,
+      "neutral": 242
+    },
+    "val": {
+      "positive": 10,
+      "negative": 20,
+      "neutral": 45
+    },
+    "test": {
+      "positive": 8,
+      "negative": 12,
+      "neutral": 55
+    }
+  }
+}

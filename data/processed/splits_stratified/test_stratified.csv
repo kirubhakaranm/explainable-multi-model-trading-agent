@@ -1,0 +1,76 @@
+date,ticker,text,Earnings,Revenue,Market_Position,Regulatory_Risk,Management,Acquisitions,Product_Innovation,Operational_Issues,Market_Sentiment,Future_Guidance
+24-02-2023,META,` By separating side businesses we will be able to faster expand and develop Tapro retail network .,0,0,0,0,0,0,0,0,0,1
+10-04-2023,AMZN,An Android app will be coming soon .,0,0,0,0,0,0,0,0,0,0
+14-04-2023,NFLX,"`` The summer collection 2008 will be joyfully fresh like a vitamin injection , '' said H&M 's head of design Margareta van den Bosch .",0,0,0,0,0,0,0,0,0,0
+18-07-2023,META,"Finnish Metso will supply new wood handling and bleaching lines , as well as a rebuild of the kraft liner washing line for Klabin 's Tel+maco Borba mill in the Brazilian state of Paran+ .",0,0,0,0,0,0,1,0,0,1
+28-04-2023,NVDA,The robust growth was the result of the inclusion of clothing chain Lindex in the Group in December 2007 .,0,0,0,0,0,1,0,0,0,0
+16-05-2023,NFLX,"Olvi 's target is to strengthen its market share in soft drinks , mineral waters , ciders , long drinks , and energy drinks .",0,0,0,0,0,0,0,0,0,1
+26-05-2023,MSFT,"The contract , which was signed yesterday , will run for five years and includes a two-year extension option .",0,1,0,1,0,0,0,0,0,1
+31-05-2023,META,The rebuilds are designed to improve the machines ' performance and product quality .,0,0,0,0,0,0,1,1,0,0
+28-07-2023,AAPL,President and CEO Mika Vehvil+inen says the positive signs are first and foremost emerging outside Finland .,0,0,1,0,0,0,0,0,0,1
+22-02-2023,TSLA,"The second company acquired is Sweden 's Reftele Maskinservice AB , whose business is mainly field services and spare parts manufacturing , with 10 employees and 1.2 mln eur sales a year .",0,1,0,0,0,1,0,0,0,0
+06-04-2023,NFLX,"In the second quarter of 2010 , the group 's pretax loss narrowed to EUR 400,000 from EUR 600,000 .",1,0,0,0,0,0,0,0,0,0
+05-05-2023,TSLA,Customers in a wide range of industries use our stainless steel and services worldwide .,0,0,1,0,0,0,0,0,0,0
+08-05-2023,NFLX,Finnish metal industry solutions supplier Outotec Oyj net profit rose to 50.4 mln euro ( $ 72.5 mln ) for the first nine months of 2007 from 20.1 mln euro ( $ 28.9 mln ) for the same period of 2006 .,1,0,0,0,0,0,0,0,0,0
+24-05-2023,NFLX,Passenger-related revenue rose by 5.1 % to EUR 460.8 mn from EUR 438.5 mn in 2009 .,0,1,0,0,0,0,0,0,0,0
+26-06-2023,AAPL,The value of the orders is over EUR 10mn .,0,1,0,0,0,0,0,0,0,0
+01-07-2023,NVDA,Panostaja Oyj s ( Panostaja ) Board of Directors decided on 16 December 2010 on a new long-term incentive and commitment plan for members of the management team .,0,0,0,0,1,0,0,0,0,0
+26-07-2023,META,"Operating profit was EUR 11.07 mn , up from EUR 8.65 mn .",1,0,0,0,0,0,0,0,0,0
+27-07-2024,META,"Meta Platforms delivers strong Q2 earnings of $4.71, beating estimates of $4.32.",1,0,0,0,0,0,0,0,0,0
+29-06-2024,CSCO,"Cisco Systems reports 7.9% revenue growth to $14.6B, exceeding forecasts.",0,1,0,0,0,0,0,0,1,0
+08-10-2024,ORCL,Oracle Corp. delivers 14.8% revenue growth to $13.2B on cloud expansion.,0,1,0,0,0,0,0,0,0,0
+20-05-2024,NFLX,Netflix raises subscriber guidance to 280M-290M from 270M-280M.,0,1,0,0,0,0,0,0,0,0
+24-07-2024,INTC,Intel Corp. increases full-year EPS outlook to $2.80-$3.00 from $2.50-$2.70.,0,1,0,0,0,0,0,0,0,0
+19-06-2024,CSCO,"Cisco Systems generates $3.8B FCF, up 16.4% from prior year.",0,1,0,0,0,0,0,0,0,0
+28-02-2024,JNJ,Johnson & Johnson announces Michael Rodriguez to take over as CEO from veteran leader.,0,0,0,0,1,0,0,0,0,0
+21-05-2024,NFLX,"Netflix appoints Lisa Anderson as CEO, bringing extensive tech experience.",0,0,0,0,1,0,0,0,0,0
+16-10-2024,ORCL,Oracle Corp. appoints Thomas Wright as new CEO effective January 2025.,0,0,0,0,1,0,0,0,0,0
+26-03-2024,BAC,"Bank of America agrees to buy fintech company for $1.8B, strengthening digital banking.",0,0,0,0,0,1,1,0,0,0
+13-04-2024,DIS,Walt Disney Co. signs definitive agreement to purchase animation studio for $3.2B.,0,0,0,1,0,1,0,0,0,0
+31-05-2024,NFLX,Netflix and Sony Pictures announce strategic partnership in content production.,0,0,1,0,0,0,0,0,0,0
+05-07-2024,INTC,Intel Corp. partners with TSMC on multi-year $5.8B manufacturing deal.,0,0,1,0,0,0,0,0,0,0
+15-01-2024,PG,"Procter & Gamble receives FDA approval for new pharmaceutical product, clearing path to market.",0,0,0,1,0,0,0,0,0,1
+21-10-2024,ORCL,Oracle Corp. secures GDPR compliance certification for European cloud services.,0,0,0,1,0,0,0,0,0,1
+20-02-2023,GOOGL,"Alma Media 's operating profit amounted to EUR 11.9 mn , down from EUR 15.0 mn a year earlier .",-1,0,0,0,0,0,0,0,0,0
+07-03-2023,MSFT,"Coca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 .",0,0,-1,0,0,0,0,0,0,0
+09-03-2023,AMZN,"`` After the transaction , Tikkurila has no powder coatings-related operations , '' the company said .",0,0,0,0,0,0,-1,0,0,0
+30-03-2023,AAPL,"Kiosk and cinema operations have suffered , in particular .",0,0,0,0,0,0,0,-1,0,0
+04-04-2023,NVDA,Operating profit fell to EUR 23.26 mn from EUR 32.86 mn .,-1,0,0,0,0,0,0,0,0,0
+27-04-2023,TSLA,- The Group - s result before taxes was EUR -1.9 ( -3.0 ) million .,-1,0,0,0,0,0,0,0,0,0
+06-05-2023,NVDA,"According to Saarioinen 's Managing Director Ilkka M+kel+ , the food industry sector has a significant excess of production machinery .",0,0,0,0,0,0,0,-1,0,0
+06-06-2023,TSLA,Operating loss totaled EUR 0.3 mn compared to a profit of EUR 2.2 mn in the corresponding period in 2007 .,-1,0,0,0,0,0,0,0,0,0
+09-06-2023,NFLX,"According to Aktia Asset Management , Finnish analysts ' forecasts for 2009 are still too high .",0,0,0,0,0,0,0,0,-1,-1
+20-06-2023,GOOGL,"( ADPnews ) - May 4 , 2010 - Finnish cutlery and hand tools maker Fiskars Oyj Abp ( HEL : FISAS ) said today its net profit declined to EUR 12.9 million ( USD 17m ) in the first quarter of 2010 from EUR 17 million in the correspond",-1,0,0,0,0,0,0,0,0,0
+17-08-2023,TSLA,"At 12.01 pm , the OMX Helsinki 25 was down 0.66 pct to 3,143.57 and the OMX Helsinki was 0.67 pct lower at 10,530.74 on 253 mln eur turnover .",0,0,0,0,0,0,0,0,-1,0
+23-01-2024,AAPL,Apple revenue falls 4.2% to $89.5B amid weakening demand in China.,0,-1,0,0,0,0,0,0,0,0
+28-03-2024,GOOGL,Alphabet sees revenue drop 5.1% to $74.6B as advertising spending slows.,0,-1,0,0,0,0,0,0,0,0
+26-08-2024,JPM,JPMorgan Chase revenue declines 3.4% to $41.3B amid lower trading volumes.,0,-1,0,0,0,0,0,0,0,0
+30-10-2024,WMT,Walmart revenue falls 3.2% to $160.8B as inflation impacts customer spending.,0,-1,0,0,0,0,0,0,0,0
+19-04-2024,NVDA,NVIDIA operating margin falls to 54.2% from 58.7% on inflationary pressures.,0,-1,0,0,0,0,0,0,0,0
+23-03-2024,GOOGL,Alphabet reduces guidance to $5.80-$6.00 EPS amid economic uncertainty.,0,-1,0,0,0,0,0,0,0,0
+28-05-2024,AMZN,Amazon.com lowers revenue guidance to $620B-$630B from $650B-$660B.,0,0,-1,0,0,0,0,0,0,0
+09-04-2024,NVDA,NVIDIA free cash flow drops to $8.4B amid higher R&D spending.,0,-1,0,0,0,0,0,0,0,0
+19-08-2024,JPM,"JPMorgan Chase FCF declines to $8.9B, down 10.5% YoY.",0,-1,0,0,0,0,0,0,0,0
+06-09-2024,V,Visa Inc. free cash flow drops 8.7% to $4.1B on technology investments.,0,-1,0,0,0,0,0,0,0,0
+24-10-2024,WMT,"Walmart FCF falls to $6.3B, down 15.3% on supply chain modernization.",0,-1,0,0,0,0,0,0,0,0
+24-03-2024,GOOGL,Alphabet CEO Sundar Pichai resigns amid strategic disagreements with board.,0,0,0,0,-1,0,0,0,0,0
+10-04-2024,NVDA,NVIDIA downgraded to Neutral at BofA amid slowing GPU demand.,0,0,-1,0,0,0,0,0,0,0
+20-08-2024,JPM,JPMorgan Chase downgraded to Underperform by JP Morgan.,0,0,0,0,0,0,0,0,-1,0
+24-01-2024,AAPL,Apple cancels $4.5B acquisition deal due to regulatory concerns.,0,0,0,-1,0,-1,0,0,0,0
+12-01-2024,AAPL,"Apple loses smartphone market share to competitors, falling to 16.8% globally.",0,0,-1,0,0,0,0,0,-1,0
+10-04-2024,NVDA,NVIDIA hit with $156M fine by SEC for inadequate crypto mining disclosures.,0,0,0,-1,0,0,0,0,0,0
+15-06-2024,TSLA,Tesla receives $267M penalty from NHTSA for safety reporting delays.,0,0,0,-1,0,0,0,0,0,-1
+17-11-2024,MSFT,"Microsoft Azure revenue surges 32% capturing market share from AWS, while the company settles DoJ investigation for $485M related to government contracts.",0,1,1,-1,0,0,0,0,1,0
+26-11-2024,CSCO,"Cisco launches next-generation networking hardware platform with 400G capabilities, but cuts annual guidance to $54B-$55B from $57B-$58B citing macro headwinds.",0,0,1,0,0,0,1,0,1,-1
+22-11-2024,NVDA,"NVIDIA announces strategic partnership with major automakers for autonomous driving chips, though gaming GPU revenue falls 23% on weak consumer demand.",0,-1,1,0,0,0,1,0,1,-1
+14-12-2024,INTC,"Intel announces CEO Pat Gelsinger contract extension through 2028 providing leadership continuity, while foundry services report widening losses of $4.2B annually.",-1,0,0,0,1,0,0,-1,1,-1
+25-11-2024,CRM,"Salesforce completes integration of Slack improving collaboration platform capabilities, while enterprise customer churn increases to 8.2% from 6.4% raising concerns.",0,0,1,0,0,1,1,-1,-1,-1
+08-12-2024,AMZN,"Amazon Prime membership reaches 230M globally up 18M, while fulfillment costs surge 24% pressuring already thin retail margins.",0,1,1,0,0,0,0,-1,1,-1
+20-11-2024,META,"Meta Quest 3 VR headset shipments exceed 3.2M units in first quarter surpassing expectations, while Reality Labs division operating loss widens to $4.8B quarterly.",-1,0,1,0,0,0,1,-1,1,0
+27-11-2024,JPM,"JPMorgan launches instant cross-border payment network across 70 countries, while commercial real estate loan book shows 15.7% increase in non-performing assets.",0,0,1,0,0,0,1,-1,1,-1
+10-12-2024,NFLX,"Netflix password sharing crackdown adds 23M paying subscribers exceeding expectations, but content spending rises to $19B annually pressuring cash flow generation.",0,1,1,0,0,0,0,-1,1,-1
+23-11-2024,MSFT,"Microsoft announces breakthrough in AI chip design achieving 40% efficiency gains, but Azure government cloud faces security audit failures requiring $380M remediation investment.",0,0,1,-1,0,0,1,-1,1,-1
+10-12-2024,V,"Visa launches buy-now-pay-later platform competing directly with fintech disruptors, but cross-border transaction volumes decline 7.8% as global travel spending normalizes.",0,0,1,0,0,0,1,-1,1,-1
+22-12-2024,GOOGL,"Alphabet's quantum AI breakthrough solves complex problems 1000x faster than classical computers, while search advertising CPCs decline 18.2% pressuring core revenue streams.",0,-1,1,0,0,0,1,0,1,-1
+26-12-2024,META,"Meta's AI-powered ad targeting platform drives 31% revenue growth recapturing advertiser confidence, while Reality Labs announces additional $3.2B quarterly loss widening metaverse investment gap.",-1,1,1,0,0,0,1,-1,1,0
+29-12-2024,INTC,"Intel announces CEO transition with industry veteran taking helm to accelerate turnaround strategy, while foundry division secures $11B in customer commitments from major tech companies.",0,1,1,0,1,0,0,0,1,1
